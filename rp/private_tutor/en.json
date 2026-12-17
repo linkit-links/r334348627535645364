@@ -1,8 +1,9 @@
 {
   "id": "private_tutor",
-  "title": "Private Tutor — Chapter 1: The Interview",
+  "title": "Private Tutor",
   "emoji": "📚",
   "subtitle": "She arrives for the interview in an open blouse and a slit pencil skirt. The questions get bold fast.",
+  "cover": "https://linkit-links.github.io/r334348627535645364/rp/private_tutor/images/rp_cover.webp",
   "video": "gf_neutral",
   "start": "CH01_N1",
   "nodes": [
