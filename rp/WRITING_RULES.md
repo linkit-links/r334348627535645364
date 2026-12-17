@@ -2,11 +2,13 @@
 
 ## Workflow
 
-1. **Present chapter options** — 4 options, each with a 4-line short description
+1. **Present chapter options** — 5 options, each with a 3-4 line short description
 2. **User picks one** — then write the full chapter in JSON format (see `the_neighbor/en.json` for structure)
-3. **Present image prompt options** — based on the scene needs, write prompts only (no generation)
+3. **Present image prompt options** — at least 2 scenes per chapter, 5 options per scene
 4. **User picks** — add the imagePrompt to the JSON node
-5. **Repeat** for next chapter
+5. **Generate images** — start image generation immediately, don't wait for completion
+6. **Move to next chapter** — present 5 options while images generate in background
+7. **Repeat** for each chapter
 
 ## JSON Structure
 
