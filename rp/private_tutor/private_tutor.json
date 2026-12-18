@@ -116,7 +116,7 @@
         "Save that for me.",
         "I'll be checking."
       ],
-      "next": null
+      "next": "CH02_N1"
     },
     {
       "id": "CH02_N1",
